@@ -1,0 +1,7 @@
+*.7z
+*.zip
+*password*
+*contrase*
+.env*
+dist/
+node_modules/

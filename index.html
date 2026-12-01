@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Descarga la versión de prueba de Resorteras para Windows.">
+  <title>Resorteras · Descargar</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="release.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Resorteras</h1>
+    <p class="intro">La próxima tirada te espera.</p>
+    <div class="download">
+      <p class="version" id="version" aria-live="polite">Buscando la última versión…</p>
+      <a class="button" id="download" aria-disabled="true">Descargar para Windows</a>
+      <p class="requirements">Windows de 64 bits · Archivo .7z cifrado</p>
+      <p id="error" class="error" role="alert" hidden>No pudimos cargar la descarga. Recarga la página o inténtalo más tarde.</p>
+    </div>
+    <section aria-labelledby="instructions">
+      <h2 id="instructions">Para jugar</h2>
+      <p>Extrae el archivo con <a href="https://www.7-zip.org/">7-Zip</a>, introduce la contraseña que te compartieron y abre <strong>Resorteras.exe</strong>.</p>
+      <p>Conserva todos los archivos extraídos en la misma carpeta. Cuando haya una versión nueva, la encontrarás en este enlace.</p>
+    </section>
+    <details id="verification" hidden>
+      <summary>Verificar la descarga</summary>
+      <p>SHA-256 del archivo cifrado</p>
+      <code id="checksum"></code>
+    </details>
+    <noscript><p>Activa JavaScript o abre <a href="https://github.com/BLE4REAL/resorteras-playtest/releases/latest">la última publicación</a> para descargar el archivo cifrado.</p></noscript>
+  </main>
+</body>
+</html>

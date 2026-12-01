@@ -1,0 +1,25 @@
+@font-face{font-family:Archivo;src:url("fonts/ArchivoBlack-Regular.ttf") format("truetype");font-weight:400;font-display:swap}
+:root{color-scheme:light;--paper:#f4eddf;--ink:#302b23;--muted:#655c4e;--green:#265b42;--focus:#a13c27}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,sans-serif;line-height:1.6}
+main{width:min(100% - 48px,640px);margin:0 auto;padding:clamp(56px,12vh,130px) 0 48px}
+h1{font-family:Archivo,system-ui,sans-serif;font-weight:400;font-size:clamp(2.4rem,8.5vw,4.7rem);line-height:1.1;letter-spacing:-.035em;margin:0;text-transform:uppercase;overflow-wrap:anywhere}
+.intro{font-size:1.15rem;margin:16px 0 0;color:var(--muted)}
+.download{margin:48px 0 44px}
+.version{font-size:.92rem;color:var(--muted);font-variant-numeric:tabular-nums;margin:0 0 12px;min-height:1.5em}
+.button{display:inline-block;background:var(--green);color:#fff9ee;padding:17px 28px;border:2px solid var(--green);border-radius:6px;text-decoration:none;font-weight:650;font-size:1.05rem;line-height:1.4;transition:background .15s ease-out}
+.button:hover{background:#194630;border-color:#194630}
+.button[aria-disabled="true"]{background:#e1d7c5;border-color:#b4a792;color:#655c4e;cursor:wait;pointer-events:none}
+.requirements{font-size:.85rem;color:var(--muted);margin:12px 0 0}
+section{border-top:1px solid #cbbfa9;padding-top:26px}
+h2{font-size:1.1rem;margin:0 0 10px;line-height:1.4}
+section p{margin:0 0 14px;max-width:58ch}
+a{color:var(--green);text-underline-offset:3px}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:5px}
+details{margin-top:28px;color:var(--muted);font-size:.85rem}
+summary{cursor:pointer;width:fit-content}
+code{display:block;overflow-wrap:anywhere;font-size:.8rem;user-select:all}
+.error{color:#96351f;max-width:48ch}
+::selection{background:#d3e2b9;color:var(--ink)}
+@media(max-width:480px){main{width:calc(100% - 40px)}.button{display:block;text-align:center;padding-inline:12px}.download{margin-top:36px}}
+@media(prefers-reduced-motion:reduce){.button{transition:none}}
